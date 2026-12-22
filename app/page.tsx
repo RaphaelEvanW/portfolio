@@ -33,7 +33,7 @@ export default function Home() {
               <h1 id="rew-hero-title">Raphael Evan<br className="rew-hero-desktop-break" /> Wijayanto<span>.</span></h1>
               <p className="rew-hero-tagline">Software development.<br className="rew-hero-desktop-break" /> <span>Automation. Applied AI.</span></p>
               <p className="rew-hero-description">
-                IT Programmer at PT Sari Tirta Group and Informatics graduate.
+                IT Programmer at PT Sari Tirta Group and Informatics graduate, with hands-on production experience.
                 I build business tools, reporting pipelines, and digital workflows
                 that make everyday work easier.
               </p>

@@ -42,7 +42,7 @@ export default function Contact() {
             </h2>
 
             <p className="mt-5 max-w-xl text-base leading-7 text-[var(--muted)]">
-              I’m open to fresh graduate opportunities around software development,
+              I’m open to new opportunities around software development,
               workflow automation, reporting systems, and AI-related engineering work.
             </p>
           </div>
