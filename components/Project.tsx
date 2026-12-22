@@ -496,12 +496,22 @@ function ProjectModal({
                   </span>
                 </div>
               ) : null}
-              <div className="relative flex h-[260px] w-full items-center justify-center overflow-hidden rounded-xl border border-[var(--border-soft)] bg-[var(--surface-strong)] sm:h-[430px]">
+              <div
+                className="group relative flex h-[260px] w-full cursor-zoom-in items-center justify-center overflow-hidden rounded-xl border border-[var(--border-soft)] bg-[var(--surface-strong)] sm:h-[430px]"
+                onMouseMove={(event) => {
+                  // Zoom follows the cursor, so every part of a screenshot is reachable.
+                  const box = event.currentTarget.getBoundingClientRect();
+                  const x = ((event.clientX - box.left) / box.width) * 100;
+                  const y = ((event.clientY - box.top) / box.height) * 100;
+                  const image = event.currentTarget.querySelector("img");
+                  if (image) image.style.transformOrigin = `${x}% ${y}%`;
+                }}
+              >
                 <Image
                   src={selectedImage}
                   alt={project.imageCaptions?.[activeImageIndex] ?? project.title}
                   fill
-                  className="object-contain p-3"
+                  className="object-contain p-3 transition-transform duration-300 group-hover:scale-[2]"
                   sizes="(min-width: 1024px) 720px, 100vw"
                 />
               </div>
